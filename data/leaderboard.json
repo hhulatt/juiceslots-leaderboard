@@ -1,7 +1,7 @@
 {
-  "cycle": "2026-12-01",
-  "periodStart": "2026-12-01",
-  "periodEnd": "2026-12-31",
+  "cycle": "2027-01-01",
+  "periodStart": "2027-01-01",
+  "periodEnd": "2027-01-31",
   "cycleMode": "monthly",
   "cycleStartDay": 1,
   "timezone": "Europe/London",
@@ -17,7 +17,7 @@
   "boardSize": 25,
   "totalWagered": 0,
   "playerCount": 0,
-  "cacheUpdatedAt": "2026-12-31 05:56:52",
-  "updatedAt": "2026-12-31T05:56:52.225Z",
+  "cacheUpdatedAt": "2027-01-01 03:30:44",
+  "updatedAt": "2027-01-01T03:30:44.225Z",
   "entries": []
 }
